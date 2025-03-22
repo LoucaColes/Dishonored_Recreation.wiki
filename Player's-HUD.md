@@ -1,3 +1,4 @@
 # Icons
-![position](https://github.com/user-attachments/assets/ec7eef15-30ba-4766-b177-9355459595ac)
-![standing](https://github.com/user-attachments/assets/0c335a1e-3d40-449e-b38a-ae1c0c9dc055)
+[Standing Icon](https://www.flaticon.com/free-icon/standing_11432043?term=stand&page=1&position=4&origin=style&related_id=11432043)
+[Crouch Icon](https://www.flaticon.com/free-icon/position_9927003?term=crouch&page=1&position=3&origin=style&related_id=9927003)
+
