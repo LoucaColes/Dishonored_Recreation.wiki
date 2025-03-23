@@ -1,0 +1,1 @@
+The system uses a spherecast or boxcast to detect whether there is an item the player is looking at. If there is, it needs to show the interaction prompt widget. Depending on the item, this prompt might change, such as a locked door or bread which has a hand element next to the interaction prompt.
