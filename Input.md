@@ -8,7 +8,7 @@
 | Jump              |   Space  |
 | Crouch            |   C      |
 | Sprint            |   Shift  |
-| Sprint            |   Shift  |
-| Sprint            |   Shift  |
-| Sprint            |   Shift  |
-| Sprint            |   Shift  |
+| Lean Left         |   Q      |
+| Lean Right        |   E      |
+| Interact          |   F      |
+| Attack            |   LMB    |
