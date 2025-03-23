@@ -2,7 +2,8 @@
 [Control Scheme WIP](https://www.padcrafter.com/?templates=Dishonored+Control+Scheme&leftStick=Movement%2FChange+Lean+Direction&rightStick=Camera&bButton=Crouch%2FSlide&aButton=Jump%2FClamber&startButton=Pause&backButton=Objectives%2FNotes%2FInventory&yButton=Leaning&leftStickClick=Sprint)
 
 # Keyboard & Mouse
-| **Action**            | **Key**      |
+[Mapping](https://www.gamepressure.com/dishonored/pc/zc43da)
+| **Action**        | **Key**  |
 | :---------------- | :------: |
 | Movement          |   WASD   |
 | Jump              |   Space  |
@@ -12,3 +13,6 @@
 | Lean Right        |   E      |
 | Interact          |   F      |
 | Attack            |   LMB    |
+| Use Power         |   RMB    |
+| Block/Choke       |   CTRL   |
+| Zoom In           |   ALT    |
